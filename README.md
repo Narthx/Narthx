@@ -20,4 +20,4 @@ under the same governance discipline I write about.
 Things I care about beyond this: decentralized protocols, document control,
 and systems that stay trustworthy when nobody's watching.
 
-Contact: @Reprobus on Nostr.
+Contact: chris@narthx.com
