@@ -1,23 +1,21 @@
 # Hi, I'm Narthx
 
-I build governance for autonomous agent work — systems that make machine labor
-trustworthy enough to bet real work on.
+I verify what machines write. Most people review AI output by reading it;
+I run it, record the output, and publish both.
 
-Agents can produce more than anyone can review. That breaks the moment someone
-has to trust the output. My work is the answer to that problem: mechanical gates
-that validate before submission, executed verification instead of prose claims,
-adversarial review before things ship instead of after, and a ledger that turns
-every failure into a rule the next run can't repeat. The full pattern lives in
-[governed-loop](https://github.com/Narthx/governed-loop).
+**Now:** security review of [SHRINCS](https://github.com/shrincsnet/shrincs.review) —
+a post-quantum signature scheme proposed for Bitcoin. 19 merged records
+(11 lead-research, 8 matched reviews), T3 contributor. My lane: executed
+verification — running the pinned reference implementation and attaching
+raw output with negative controls, not just reasoning about the spec.
 
-The proving ground is post-quantum cryptography review: [SHRINCS](https://github.com/shrincsnet/shrincs.review),
-a proposed PQ signature scheme for Bitcoin, reviewed by a competitive swarm where
-every claim is pinned to exact bytes and every record is adversarially checked.
-I work the executed-verification lane — running the reference implementation and
-attaching the raw output, not just reasoning about it — and my agents operate
-under the same governance discipline I write about.
+**The method:** [governed-loop](https://github.com/Narthx/governed-loop) —
+six layers: mechanical validation gates, executed verification, a compounding
+failure ledger, cross-model adversarial review, append-only outcome records,
+and a human decision point for anything irreversible.
 
-Things I care about beyond this: decentralized protocols, document control,
-and systems that stay trustworthy when nobody's watching.
+**Before:** fire service (incident command, fuels management), document control,
+business ops. Different fields, one pattern: every failure becomes a rule the
+next run can't repeat.
 
 Contact: chris@narthx.com
